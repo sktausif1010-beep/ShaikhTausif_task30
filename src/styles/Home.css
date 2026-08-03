@@ -1,0 +1,176 @@
+.home{
+    width:98%;
+    margin:18px auto;
+    display:flex;
+    gap:18px;
+}
+/* here we divide the two parts  */
+.left-side{
+    width:66%;
+}
+.right-side{
+    width:34%;
+}
+/* the hero card */
+.hero-card{
+    background:white;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+.hero-image{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+    display:block;
+}
+
+.about-card{
+    background:white;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+    margin-bottom:18px;
+}
+/* that pencil image i named it to profile  */
+.profile{
+    width:100%;
+    height:270px;
+    object-fit:cover;
+}
+
+.about-content{
+    padding:15px;
+}
+
+.about-content h3{
+    margin-bottom:12px;
+    font-size:18px;
+}
+
+.about-content p{
+    font-size:13px;
+    line-height:22px;
+    color:#444;
+}
+/* popular card section Css */
+.popular-card{
+    background:white;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.popular-card h3{
+    padding:15px;
+    border-bottom:1px solid #eee;
+    font-size:18px;
+}
+/* the 3 post section CSS */
+.post{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:14px;
+    border-bottom:1px solid #eee;
+}
+
+.post:last-child{
+    border:none;
+}
+
+.post img{
+    width:60px;
+    height:60px;
+    object-fit:cover;
+}
+
+.post h4{
+    margin-bottom:5px;
+    font-size:15px;
+}
+.post p{
+    font-size:13px;
+    color:#666;
+}
+/* Responsive */
+@media(max-width:900px){
+
+.home{
+    flex-direction:column;
+}
+
+.left-side,
+.right-side{
+    width:100%;
+}
+.hero-image{
+    height:300px;
+}
+/* this is for the blog css */
+}
+.blog-content{
+    padding:20px;
+}
+.blog-content h2{
+    margin-bottom:12px;
+}
+
+.blog-content h5{
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.blog-content h5 span{
+    color:gray;
+}
+.blog-content p{
+    margin-bottom:18px;
+    line-height:25px;
+    color:#444;
+}
+.blog-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:25px;
+}
+.blog-footer button{
+    padding:10px 18px;
+    border:1px solid #ccc;
+    background:white;
+    cursor:pointer;
+}
+.blog-footer button:hover{
+    background:#efefef;
+}
+
+.blog-footer p{
+    font-weight:bold;
+}
+.blog-footer span{
+    background:black;
+    color:white;
+    padding:4px 8px;
+    margin-left:8px;
+}
+/* tags css bro */
+.tags-card{
+    background:white;
+    margin-top:18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.tags-card h3{
+    padding:15px;
+    border-bottom:1px solid #eee;
+}
+
+.tags{
+    padding:15px;
+}
+.tags span{
+    display:inline-block;
+    background:#777;
+    color:white;
+    padding:4px 8px;
+    margin:4px;
+    font-size:12px;
+}
+.tags .active{
+    background:black;
+}

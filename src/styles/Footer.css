@@ -1,0 +1,36 @@
+.footer{
+    background:#2f3746;
+    color:white;
+    height:65px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 70px;
+    margin-top:20px;
+}
+
+.footer p{
+    font-size:13px;
+}
+
+.footer button{
+    background:#566273;
+    color:white;
+    border:none;
+    padding:7px 15px;
+    cursor:pointer;
+    font-size:12px;
+}
+
+.footer-btn{
+    background:#566273;
+    color:white;
+    border:none;
+    padding:7px 15px;
+    cursor:pointer;
+    font-size:12px;
+}
+
+.footer-btn:hover{
+    background:#454f5c;
+}

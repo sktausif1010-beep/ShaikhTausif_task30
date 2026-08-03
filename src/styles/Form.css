@@ -1,0 +1,62 @@
+.form-container{
+    min-height:75vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.form-card{
+    width:420px;
+    background:white;
+    padding:30px;
+    border-radius:4px;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+.form-card h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:28px;
+}
+
+.input-box{
+    margin-bottom:18px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:500;
+}
+.input-box input{
+    width:100%;
+    padding:12px;
+    border:1px solid #cccccc;
+    border-radius:3px;
+    outline:none;
+    font-size:15px;
+}
+.input-box input:focus{
+    border:1px solid #4CAF50;
+}
+.submit-btn{
+    width:100%;
+    margin-top:10px;
+    padding:12px;
+    border:none;
+    background:#4CAF50;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:3px;
+}
+
+.submit-btn:hover{
+    background:#3d9642;
+}
+@media(max-width:600px){
+
+.form-card{
+    width:92%;
+    padding:22px;
+}
+
+}
